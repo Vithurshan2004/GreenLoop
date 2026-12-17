@@ -36,7 +36,8 @@ A Java Swing application developed by **Tecsoz** to automate **GreenLoop** packa
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/matheeshapathirana/greenloop.git
+    
+git clone https://github.com/Vithurshan2004/GreenLoop.git
     ```
 2. Navigate to the project folder:
     ```bash
